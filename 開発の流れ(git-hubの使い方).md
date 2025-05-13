@@ -23,6 +23,7 @@ git checkout -b kajiwara/develop/issue13
 ### サブIssueがある場合のブランチ構成
 
 親Issue用にブランチを切ったあと、サブIssue用の作業ブランチは**親Issueブランチから派生させる**。
+サブIssueをまだ書いていない場合は[issueについて](https://github.com/tyumu/FitChase/wiki/issue%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を参考に書いてから次に進む
 
 例：
 
