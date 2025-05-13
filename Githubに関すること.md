@@ -19,16 +19,7 @@
 ```
 PRする先は必ずreleaseブランチにすること
 
-![images](PR.png)
-
-## Labelの更新
-labelを設定したいリポジトリのディレクトリに移動します。
-```bash
-cd {ディレクトリパス}
-```
---token でアクセストークンを設定し、 --labels でJSONファイルを指定します。
-```bash 
-github-label-setup --token {Githubのアクセストークン} --labels {自分の設定した.json} myname/myrepo
+<img width="1227" alt="PR" src="https://github.com/user-attachments/assets/67419e87-3ddd-4456-bdfd-9c53f636aa17" />
 ```
 
 
