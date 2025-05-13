@@ -50,10 +50,25 @@ git branch
 ```bash
 git status              # 変更確認
 git add .               # すべての変更をステージング
-git commit -m "作業内容を簡潔に書く"
+git commit -m "コミットメッセージ 作業内容を簡潔に書く"
 ```
 
 > Git Bashではプロンプトに現在のブランチ名が表示されるため、ブランチの確認がしやすい。windowsキー押して検索したら多分出てくる
+
+## コミットメッセージ
+1.何をしたかを書く
+* add  機能追加
+* modify  機能修正
+* wip  わからない場合
+
+2.issue番号を書く  
+自分が担当しているissue番号を書く  
+
+3.変更した内容の概要を書く  
+コミットメッセージの例  
+```bash
+[add] #6 ⚪︎⚪︎を実装
+```
 
 ---
 
@@ -79,9 +94,8 @@ git push origin kajiwara/develop/issue△○
 - サブIssueの作業ブランチ → 親IssueブランチにPR  
   → 親Issueブランチ → `main` に最終的にマージ
 
-```text
-feature/sub-task-1 --> feature/parent-issue --> main
-```
+> 画像は `develop/yanai/issue-15` ブランチを `release` ブランチにマージするリクエストをしている
+<img width="1227" alt="PR" src="https://github.com/user-attachments/assets/67419e87-3ddd-4456-bdfd-9c53f636aa17" />
 
 - サブIssueごとにPRを分けておくとレビューしやすく、履歴も明確になる
 
